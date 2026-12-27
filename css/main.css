@@ -1,0 +1,201 @@
+:root {
+    --bg: #0d1117;
+    --card: #161c22;
+    --border: #232b33;
+    --green: #22c55e;
+    --text: #ffffff;
+    --gray: #8b949e;
+}
+*{
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: var(--bg);
+}
+.containter{
+    padding-left: 15px;
+    padding-right:15px ;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (min-width: 768px) {
+    .containter{
+        width: 750px;
+    }
+}
+@media (min-width: 992px){
+    .containter{
+        width:970px;
+    }
+}
+@media(min-width: 1200px){
+    .containter{
+        width:1170px;
+    }
+}
+.page{
+    margin-top: 0;
+    color: white;
+}
+.page .header{
+    margin: 10px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.page .header .input{    
+    margin-left: 20px;
+    position: relative;
+} 
+.page .header .input input{
+    padding: 9px;
+    background-color: #333;
+    border: 0;
+    border-radius: 15px;
+    caret-color: #eee;
+    padding-left: 40px;
+    width: 500px;
+    color: white;
+}
+.page .header .input i{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 15px;
+    color: #555;
+    margin-left: 10px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(300px,1fr));
+    gap: 10px;
+}
+.cards .card{
+    background-color: var(--card);
+    border:2px solid  var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 10px;
+}
+.cards .card .AyahPlay{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+.cards .card .AyahPlay .cycle{
+    margin: 20px;
+    padding: 10px;
+    border-radius: 50%;
+    background-color: var(--green);
+}
+.cards .card .AyahPlay .cycle span{
+    font-size: 20px;
+    font-weight: bold;
+}
+.cards .card .AyahPlay .name-NumbersAyhs{
+    display: flex;
+    flex-direction: column;
+}
+.cards .card .AyahPlay .name-NumbersAyhs .name{
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+.card .button{
+    margin-right: 30px;    
+}
+.card .button button{
+    background-color:var(--card) ;
+    color: var(--gray);
+    padding: 9px;
+    border-radius: 50%;
+    border: 1px solid var(--gray);
+}
+.footer{
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    background-color: var(--card);
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+}
+.footer .containter{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer .containter .play{
+    margin-right: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.footer .containter .play .icons button{
+    background-color: transparent;
+    color: white;
+    border: 0;
+    font-size: 25px;
+    cursor: pointer;
+}
+.footer .containter .play .icons #play{
+    padding: 5px;
+    border-radius: 50%;
+    background-color: var(--green);
+}
+.footer .containter .play .input{
+    width: 300%;
+}
+.footer .containter .play .input input{
+    width: 100%;
+}
+.footer .containter .play .input .spans{
+    display: flex;
+    justify-content: space-between;
+    color: var(--gray);
+}
+.active .button button{
+    background-color: var(--green);
+    color: white;
+    border: 0;
+}
+@media(max-width:767px){
+    .page .header .input {
+        display: none;
+    }
+    .footer .containter .play{
+        margin-right: 0;
+    }
+    .footer .containter .play .input{
+        width: 100%;
+    }
+    .footer .containter .play .input input{
+        width: 100%;
+        
+    }
+    .page .header h1{
+        margin: 0;
+    }
+    .footer .containter .play .icons{
+        display: flex;
+    }
+}
+@media(max-width:992px){
+    .page .header .input input{
+        width: 400px;
+    }
+    .page .header{
+        margin-left: 50px;
+    }
+    .page .header h1{
+        font-size: 25px;
+        margin-left: 10px;
+    }
+}
+
+
+
+
